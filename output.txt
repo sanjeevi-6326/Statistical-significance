@@ -1,0 +1,12 @@
+Welch t-test (total_bill: smoker vs non-smoker)
+  n = 93 vs 151, mean = 20.76 vs 19.19
+  t = 1.284, p = 0.2008 -> Not significant: fail to reject H0
+Mann-Whitney U
+  skew = 1.13, U = 7532, p = 0.3413 -> Not significant: fail to reject H0
+Chi-square test (sex vs smoker)
+smoker  No  Yes
+sex            
+Female  54   33
+Male    97   60
+  smallest expected count = 33.2
+  chi2 = 0.0000, dof = 1, p = 1.0000 -> Not significant: fail to reject H0
